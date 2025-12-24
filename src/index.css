@@ -1,0 +1,43 @@
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.outside-wrapper {
+  display: grid;
+  grid-template-columns: 50%,50%;
+}
+.sidebar {
+  background-color: aqua;
+  width: 250px;     
+  height: 100vh;    
+
+
+  color: white;
+
+  position: fixed; 
+  top: 0;
+  left: 0;
+}
+
+.img-div {
+padding: 3rem 5rem;
+}
+
+.img-div img {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1rem 2rem;
+  border-radius: 2px ;
+  color: chocolate;
+
+} */
+ 
+@import "tailwindcss";
